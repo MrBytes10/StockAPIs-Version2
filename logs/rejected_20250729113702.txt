@@ -1,0 +1,8 @@
+Invalid CSV entry: Agro Chemical Dispensary, Kisumu, Lat:0, Lng:35
+Invalid CSV entry: Churo GOK Dispensary, Baringo, Lat:0, Lng:36
+Invalid CSV entry: Hamey Dispensary, Garissa, Lat:0, Lng:39.21363
+Invalid CSV entry: Kaanwa CFW Clinic, Tharaka Nithi, Lat:0, Lng:37
+Invalid CSV entry: Kithunguthia Dispensary, Embu, Lat:0, Lng:37.57058
+Invalid CSV entry: Kubura Dispensary, Bungoma, Lat:0, Lng:34.5604
+Invalid CSV entry: Lomuke Dispensary, Baringo, Lat:0, Lng:36
+Invalid CSV entry: Maikona GOK dispensary(north horr), Marsabit, Lat:0, Lng:33.9807
