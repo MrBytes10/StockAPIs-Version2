@@ -4,6 +4,7 @@ using Microsoft.Identity.Client;
 using MyStockAPIs.CustomMappers;
 using MyStockAPIs.Data;
 using MyStockAPIs.DTOs;
+using MyStockAPIs.Interfaces;
 
 namespace MyStockAPIs.Controllers
 {
@@ -13,10 +14,12 @@ namespace MyStockAPIs.Controllers
     public class StockControllers:ControllerBase
     {
         private readonly ApplicationDBContext _context;
-        public StockControllers(ApplicationDBContext context)
+        private readonly IStockRepository _stockRepository;
+        public StockControllers(ApplicationDBContext context, IStockRepository stockRepository)
         {
             _context = context;
-            
+            _stockRepository= stockRepository;
+
         }
 
         // making our endpoint 1
@@ -38,18 +41,19 @@ namespace MyStockAPIs.Controllers
         }
 
 
-        //Get all stock
-        [HttpGet]
-        public async Task<IActionResult> GetAllStockInDb() 
+        //Get all stocks
+        [HttpGet("GetAllStocks")]
+        public async Task<IActionResult> GetAllStocks() 
         {
             //var myStocks = _context.Stocks.ToList()
-            var myStocks = await _context.Stocks.ToListAsync();
+            //var myStocks = await _context.Stocks.ToListAsync();
+            var myStocks=await _stockRepository.GetAllAsync(); // using our repository to get all stocks
             var stockDto= myStocks.Select(s => s.ToStockDto()); // now changed to use DTOs with our custom mapper...
             return Ok(stockDto); // mystocks already has been converted to DTOs using toStockDto() extension method
         }
 
         //Get stock by id
-        [HttpGet("{id}")]
+        [HttpGet("GetStockById/{id}")]
         public async Task<IActionResult> GetStockById([FromRoute] int id)
         {
             var singleStock = await _context.Stocks.FindAsync(id);

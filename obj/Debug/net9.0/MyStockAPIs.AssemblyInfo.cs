@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyStockAPIs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7463c3f1f174b04d8c9c90c84e34b9579e53bf92")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+654f80ce883997b5596fdc484c5378a1940ef4f1")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyStockAPIs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyStockAPIs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

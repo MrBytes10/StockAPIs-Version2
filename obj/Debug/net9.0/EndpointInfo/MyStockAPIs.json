@@ -253,7 +253,7 @@
         }
       }
     },
-    "/api/v2/stock": {
+    "/api/v2/stock/GetAllStocks": {
       "get": {
         "tags": [
           "StockControllers"
@@ -265,7 +265,7 @@
         }
       }
     },
-    "/api/v2/stock/{id}": {
+    "/api/v2/stock/GetStockById/{id}": {
       "get": {
         "tags": [
           "StockControllers"

@@ -3095,3 +3095,119 @@ Content Type: application/json; charset=utf-8
 
 ================================================================================
 
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-22 05:33:03.702 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNF14GO7OG6P:00000013
+⏱️  Duration: 3430ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: GET
+Path: /api/v2/stock/GetAllStocks
+Remote IP: ::1
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br, zstd
+  Accept-Language: en-US,en;q=0.9
+  Cookie: _ga=GA1.1.193081823.1741846203; _ga_2NHKCE7933=GS2.1.s1747056327$o2$g1$t1747056381$j6$l0$h0
+  Host: localhost:7015
+  priority: u=1, i
+  Referer: https://localhost:7015/swagger/index.html
+  sec-ch-ua: "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+  sec-ch-ua-mobile: ?0
+  sec-ch-ua-platform: "Windows"
+  sec-fetch-dest: empty
+  sec-fetch-mode: cors
+  sec-fetch-site: same-origin
+  User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 200 OK
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+[
+  {
+    "id": 1,
+    "symbol": "MSFT",
+    "companyName": "Microsoft Corporation",
+    "purchase": 327.80,
+    "lastDividend": 0.68,
+    "industry": "Technology",
+    "marketCap": 2700000000000
+  },
+  {
+    "id": 2,
+    "symbol": "TSLA",
+    "companyName": "Tesla",
+    "purchase": 100.00,
+    "lastDividend": 1.10,
+    "industry": "Automotive",
+    "marketCap": 2345999999
+  },
+  {
+    "id": 3,
+    "symbol": "VTI",
+    "companyName": "Vanguard Total Investiments",
+    "purchase": 3300.00,
+    "lastDividend": 33.00,
+    "industry": "Index Fund",
+    "marketCap": 9999999999
+  },
+  {
+    "id": 4,
+    "symbol": "JGJ",
+    "companyName": "Johnson \u0026 Johnson",
+    "purchase": 163.45,
+    "lastDividend": 1.19,
+    "industry": "Healthcare",
+    "marketCap": 420000000000
+  },
+  {
+    "id": 5,
+    "symbol": "KAT",
+    "companyName": "Ketraco",
+    "purchase": 300.00,
+    "lastDividend": 220.00,
+    "industry": "Kenya",
+    "marketCap": 30000000
+  },
+  {
+    "id": 6,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 8,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 9,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  }
+]
+
+================================================================================
+
