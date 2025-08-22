@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Identity.Client;
 using MyStockAPIs.CustomMappers;
 using MyStockAPIs.Data;
@@ -21,11 +22,11 @@ namespace MyStockAPIs.Controllers
         // making our endpoint 1
         //POST stocks endpoint
        [ HttpPost("CreateStock")]
-       public IActionResult CreateStock([FromBody] CreateStockRequestDto stockDto)
+       public async Task<IActionResult>  CreateStock([FromBody] CreateStockRequestDto stockDto)
         {
             var stockModel = stockDto.ToStockFromCreateRequestDto();
-            _context.Stocks.Add(stockModel);
-            _context.SaveChanges();
+            await _context.Stocks.AddAsync(stockModel);
+            await _context.SaveChangesAsync();
             // Option 1: Return a custom string message
            // return Ok($"Stock Created as: {stockModel.Symbol}, Price: {stockModel.Purchase}");
 
@@ -39,18 +40,19 @@ namespace MyStockAPIs.Controllers
 
         //Get all stock
         [HttpGet]
-        public IActionResult GetAllStockInDb() 
+        public async Task<IActionResult> GetAllStockInDb() 
         {
             //var myStocks = _context.Stocks.ToList()
-            var myStocks = _context.Stocks.ToList().Select(s => s.ToStockDto()); // now changed to use DTOs with our custom mapper...
-            return Ok(myStocks); // mystocks already has been converted to DTOs using toStockDto() extension method
+            var myStocks = await _context.Stocks.ToListAsync();
+            var stockDto= myStocks.Select(s => s.ToStockDto()); // now changed to use DTOs with our custom mapper...
+            return Ok(stockDto); // mystocks already has been converted to DTOs using toStockDto() extension method
         }
 
         //Get stock by id
         [HttpGet("{id}")]
-        public IActionResult GetStockById([FromRoute] int id)
+        public async Task<IActionResult> GetStockById([FromRoute] int id)
         {
-            var singleStock = _context.Stocks.Find(id);
+            var singleStock = await _context.Stocks.FindAsync(id);
             if(singleStock==null)
             {
                 return NotFound(); // a form of IActionResult
@@ -60,9 +62,9 @@ namespace MyStockAPIs.Controllers
 
         // Update stock by id
         [HttpPut("UpdateStock/{id}")]
-        public IActionResult UpdateStockById([FromRoute] int id, [FromBody] UpdateStockRequestDto UpdateDto)
+        public async Task<IActionResult> UpdateStockById([FromRoute] int id, [FromBody] UpdateStockRequestDto UpdateDto)
         {
-            var stockModel = _context.Stocks.FirstOrDefault(x => x.Id == id);
+            var stockModel = await _context.Stocks.FirstOrDefaultAsync(x => x.Id == id);
             if (stockModel==null)
             {
                 return NotFound("That stock Id doesn't exist");
@@ -74,7 +76,7 @@ namespace MyStockAPIs.Controllers
             stockModel.Industry = UpdateDto.Industry;
             stockModel.MarketCap = UpdateDto.MarketCap;
 
-            _context.SaveChanges();
+            await _context.SaveChangesAsync();
             // Option 1: Return the stockModel
             ////return Ok(stockModel.ToStockDto());
             
@@ -89,15 +91,15 @@ namespace MyStockAPIs.Controllers
         // Delete Endpoint
         [HttpDelete]
         [Route("DeleteStockById/{id}")] // this is the same as [HttpDelete("{id}")]
-        public IActionResult DeleteStockById([FromRoute] int id)
+        public async Task<IActionResult> DeleteStockById([FromRoute] int id)
         {
-            var stockModel = _context.Stocks.FirstOrDefault(x => x.Id == id);
+            var stockModel = await _context.Stocks.FirstOrDefaultAsync(x => x.Id == id);
             if (stockModel == null)
             {
                 return NotFound(new { message="This stockId wasn't found", stockId=id});
             }
-            _context.Stocks.Remove(stockModel);
-            _context.SaveChanges();
+            _context.Stocks.Remove(stockModel); //never add Async to RemoveAsync, it is not an async method, because it is not an IO operation, it is a memory operation
+            await _context.SaveChangesAsync();
             // Option 1: Return a custom string message
             // return NoContent(); // No content to return, but the deletion was successful
 

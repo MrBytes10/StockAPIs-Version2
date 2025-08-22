@@ -171,22 +171,6 @@
   },
   {
     "ContainingType": "MyStockAPIs.Controllers.StockControllers",
-    "Method": "DeleteStockById",
-    "RelativePath": "api/v2/stock/{id}",
-    "HttpMethod": "DELETE",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "MyStockAPIs.Controllers.StockControllers",
     "Method": "CreateStock",
     "RelativePath": "api/v2/stock/CreateStock",
     "HttpMethod": "POST",
@@ -196,6 +180,22 @@
       {
         "Name": "stockDto",
         "Type": "MyStockAPIs.DTOs.CreateStockRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyStockAPIs.Controllers.StockControllers",
+    "Method": "DeleteStockById",
+    "RelativePath": "api/v2/stock/DeleteStockById/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
         "IsRequired": true
       }
     ],

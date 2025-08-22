@@ -2081,3 +2081,777 @@ Content Type: application/json; charset=utf-8
 
 ================================================================================
 
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 05:34:07.838 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUS9:00000011
+⏱️  Duration: 2713ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: GET
+Path: /api/v2/stock
+Remote IP: ::1
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br, zstd
+  Accept-Language: en-US,en;q=0.9
+  Cookie: .AspNetCore.Antiforgery.pYDVcaH4NUY=CfDJ8MO3LzvhetJMtEpHkXlqB7zjMmoksRqUVY6PqlMlVTH-CDkrheKqGSshwXp8zTxjqv-JZjr0LctNrAbnerYL_S5dgKr4VGBv4BtdHVhjfovoPG-CFyg-n1kXL0pRjD44En8ahfhpzdLfSkPdPYvkYZM; _ga=GA1.1.1559382876.1741878375; .AspNetCore.Antiforgery.wR7UGBWg3pQ=CfDJ8MO3LzvhetJMtEpHkXlqB7zbZWiyybbQ8bGG21K_Qq6cVcY3iziBNK-9dhs6NSjM2GxwevZXpXX5FL0Cf1-mnVYmRENNA9xO_Xn1oEurfl6exgysZKN-nsmf2emGAV7fWs2NbOI3Uq8mZ1bSu07LI5Q; .AspNetCore.Antiforgery.SjkLaH4e5ME=CfDJ8MO3LzvhetJMtEpHkXlqB7xESsEudiLpIkltdm9n8SfjG5mDQMg0OQj1iRvwUvGjs4BAaqIPuVbq0vZ7z4RXsDpjewHRVDuBdyGUGF2ApCvpiCLbqJtNdnrBH1CbOogWS3U3_wcnwmdNPRpx9e-Nm9A; .AspNetCore.Antiforgery.BjjINtxfnXk=CfDJ8FWxvE2ikE1EjQxiKfnQusglW3_sEF0dtgsGMZJKdx70rlB-55SdxJMWtKmMWkb7maTn_cb4diLtthSi6HXn2JifF1vLzsFR0edEdcX9ZJSaT1ZFBxJT2wl3eqeWS7nHPejiE1CcxGruENCblk6BNZA; .AspNetCore.Antiforgery.8OQEEoxDuso=CfDJ8FWxvE2ikE1EjQxiKfnQushjFjU_ElJ5we_FtSjT71j_LPAoWlzZFMZutWYSP6K-DYkYWge507KS4645Sb2NhzdvXQWHheRH1lz0DNP4lvZrNPHVrtjxiKcSV8a4qaP_CqHJ-sTorznhAZIXBrwR9A4; .AspNetCore.Antiforgery.AhKeMDX7XwY=CfDJ8FWxvE2ikE1EjQxiKfnQusikvWG4dl0sWNJAiw3NSxx33rZgqOIip0LFFUaFFxbIMbTWUFyjg59wGBfbpiksjR6gFqHES0K6G778CetDbbW-ewdOh8FCN5jRsQPFZ0Jcu0MzvZAu8QjZGkAXS1JZdvA; .AspNetCore.Antiforgery.WaGYNSn0P28=CfDJ8FWxvE2ikE1EjQxiKfnQusg6F8THiX5sKyBNKn2OHKDCQy5u1AiXxynHM5tnX8-yZ26I5vPzo8xUgLIl9dIBulByZncrDEiFeTdcKktCwtYawHYXg1zKReKKSX9f3WKHXPVkfM8L7bkEsATfOH1vuWM; .AspNetCore.Antiforgery.uicttDrLhko=CfDJ8FWxvE2ikE1EjQxiKfnQusjJiUg93tFvVG5TeaLcIBxz-upOIeODeEJTQw_NWe3Q6_yxwYUbC_jQYh9AJuOeFNq_6Y0WCgU9CID_kTuqn-jRX9ejRrQjZXj2yeyd9Jfy1eYiKc8LXUfCpsAjp4FbRqw; .AspNetCore.Antiforgery.gMEeFxiGxYA=CfDJ8FWxvE2ikE1EjQxiKfnQusjhTeNzzf5jzABRzIWE83NNSQc_jnTkEbsxoz_N-vsN77oylG-nBQwn_QNbK-iVAZi9ywCASkO_V2qmeagX_qdioByU87hzvd0rWYETmTfq0zXSUXsHmlWxY47yyGlmZE8; AdminAuth=CfDJ8FWxvE2ikE1EjQxiKfnQusglrUpvYZFNcOyA7kwflBsomBXZJ6LXiz4DO7NL4XdbSw1sGaYPR0taQwEwvLd7aL5E_-AAqmAa1ez6aiUILECTLhO81X2HYYblQ5n2fk7Om5xHaUB6pGM-JlfvgIR96G9VMgzTDBPWUQ4pCUSR6H_3d8ogsidp76KzT-fYqQom9UrKYqv7T_UpunaSHp5T8eDdCY5TE5PYxRNOsFG45P0cviy4ACFppuo7kffftDfN9j6-KFMZWofTnvrZw8cCsTaBr8iFEYztbMEhyDXilHFCu_lqcB68CwJSwjZVxHcNoUFndOLK6gEVfAZuwESLXLh-UfnbUlPAV696b-j2SbKyNK4NFAUdxUKxKMi5CS8Xzg6vkb-1zSq_TEYJVhIRCx3wMIGdlI3_L6adrPIfIP2i9jJ6OO1b25cgPylhtwNS8Jj_Okvi6h8E94RP0TycQIOmWYM9-iciIhn8btjYXUhby_Oi18Mzb90FLpfXhbjIoWjukbj_V5qwUMbWUdysrcXmGOMmLSeDqm-Kp7EJ1M5GaFPwbXrzXnNgun9vseGUbnespgpcHD6scz_1DWg_1BBXVBHGiGruz3k-DYdMO1eaD0XKhfFxcRNqXgltONxnP5niAYOdoNBKIdL465a4Gh26gV4VgQ7WdfYPka9lQTjvq-dKOLMSTx8ZJR6n63vGrUwaU01OxPcebQy8LniZO6WCCSP0Piyq1QEGkaPNX0ir73xkPKRDfTPZDRX_bxTUnJG4R_UlcDpNFwgvNhn_Slw; .AspNetCore.Antiforgery.MAT0zgqzAd4=CfDJ8FWxvE2ikE1EjQxiKfnQusi2zi-ur2OFp4CFeqzK8gaJZ5CP7jyEO0BUtaMccMBm7o5heAAL9KxnWNb9rkvZhFGsv3IcBFKO4c_sUiPLiS9kVjotyyKRranjZOOkIUBzmV-LVvFtt672XXYr9l1E2ag; .AspNetCore.Antiforgery.D6ymX2i0xDQ=CfDJ8FWxvE2ikE1EjQxiKfnQushbwoXM155qcQ55Lt76JbH3OHaqAVnI0e3qsNBozrlr982HgPlTbDixyit0ZuVr6Lz6_f3BuZoTSILgzLWAzLUblfVcevZIh2fcm_NFvaUMFqb_0AIQx8Jk6nfNd6F-9yU; CSRF-TOKEN=CfDJ8FWxvE2ikE1EjQxiKfnQusg-JIG-VCsvh-X__iDkYiy1-oT0olfY00C0OWne1F4Irxh4O054ApMhntEi7IdY3tZy8B_Crs7PSyAK1au3XZnZqCK2mclFMCUVqhJHXV_8qetRvKZhIN8hCPTD5yZnDdY; .AspNetCore.Antiforgery.WYcEegvIlRY=CfDJ8FWxvE2ikE1EjQxiKfnQusijGINuuQIZVqYAB0_xMZ0CiRJuAU3TIJ3RRf8o5Epi0sbw6KM_LAb8GY7R57atZsv-QxPG9zsBTV2dzyhb6ILCPDWAqK5_mdZUD4pzskp_5_YxX8V7dOUcG78-sg9QHdw; .AspNetCore.Antiforgery.kJlxBuqQZrs=CfDJ8FWxvE2ikE1EjQxiKfnQusi4YTmiu9GodEQdcfen_zTWOV-vHzg0O4_5b5x_G13VN-alXX2DGdV89VPFUYoMcWPudPJoSAdw3-ai86M2PlvAb-eeO72axUQ5YRfNfxIc3orZWWBhghDcw5Nto95ofR4; .AspNetCore.Antiforgery.t5ViB1gXHPw=CfDJ8FWxvE2ikE1EjQxiKfnQusiUYGYVcBqEYxLuUVlaPKa7bX5wJoMHaaP25Gsp7c5ilGLP-FsUJSx50rmiR8u7vLfXmEJsknMRlvKP0PudePC0Q5J-cUoHcIysXTJ4i9vFAI0mxpy0oVAj_t9zuqAd38M; .AspNetCore.Antiforgery.=CfDJ8FWxvE2ikE1EjQxiKfnQusgU93PUGHGxyP_4zvV4qoq1oBAjwOjGAqsYJD5a_rbqVYu5Hj4xJjkKMm8Gs-k-NOWHmq1UBjOiobskxqSUIxnVwvvfZ86_NArWJbMr2hOFQNlBEuOmm7IZy4GVLjgBp6M; __Host-X-CSRF=CfDJ8FWxvE2ikE1EjQxiKfnQusg6ithS8lYCUiI0WGXfhFm-rN5DLBtd6NYVGLuDSZlijx7SrEQvIFY8ywdw4W975Gj2kT7iNbpK8nefmKw49xwHFo-4f1XoKY8IulinHkPoITkayUoiKrtdfkdwV2B-RPo; XSRF-TOKEN=CfDJ8FWxvE2ikE1EjQxiKfnQusiu57vnH1yWZ3TPGdNIWZMGHQJCNEEzcFF626nB48td9C3zSdzas_0bbrfezMyck-7Ada7EV6R5HpC5Vhno2i_uKdrPMTASgYD4K9upWvvvicT7D0E4xoFjD2Df2xggX_o; .AspNetCore.Antiforgery.T1Qki5hDfG4=CfDJ8FWxvE2ikE1EjQxiKfnQush0IgwsHkDAA5bKIRaclhcvBcTHS1I0XwgGHO_jiofid97o-xAnH5WkOwu-8sSe4kw_DRynbgpdE67CLm8o0fmLN0HbKNvD64hgfsnoC6FUkxnbjAg0s8IcH4cb8Z8cl0Y; .AspNetCore.Antiforgery.eL9x9N167S4=CfDJ8FWxvE2ikE1EjQxiKfnQusiuoBrAPXYqlCuCaFOggaVs_3weeugg804zPWL_teRMUzektdKDSdcQ-uX32vA6onZs0FKCQvWynOtZnENmJTes7ym1A8s-IBgYbkVAf11_iRnipQTtP_uRXyS0Sy9Y35E; .AspNetCore.Antiforgery.phQmEkrK8jQ=CfDJ8FWxvE2ikE1EjQxiKfnQushyOqX8H2kLeNdbU8MIUxo3Xk8_32ViMfekapcqZ6YkefYy9wXvrkq3wuU2bg42dJft6Q1YuwsRzZxzgNgsTb7-njE_kOWGfhAjkTjXhZJA_UgqG2EuERMgARuv5jZ2J0A; ASP.NET_SessionId=gke51aqbb5h5tnue5hmsmbdg; .AspNetCore.Antiforgery.5tzYQJxiQzw=CfDJ8FWxvE2ikE1EjQxiKfnQusiGHeGZr3Zg7S-EbBabowdhct4A8LFSDKcAHpQc6XXLN0BTLpeVlFtfUOpfjY5ZV7UPeCOnXt9dRWnWG9y0Sf0slJ6est1NdQtgHYzZGdrP0C06tPBKYhClW6KKO5Ab2Z0; .AspNetCore.Antiforgery._I4uxlErmN8=CfDJ8FWxvE2ikE1EjQxiKfnQushEHXmN-27e_voGzP8KgmfP7Ku8rf0lF_EO0oXDw8_XAhnGTzPijaRettxeGtLiQxV5-JdaMNGItpnXinpWzF84viiajMacwj01sKIklR6pNDRNKrzxc9R_kLi_CsL_bpI; .AspNetCore.Antiforgery.aAUx7_Wr4UM=CfDJ8FWxvE2ikE1EjQxiKfnQusgGAUxsv3VpDzgRbgs3sL29zOzfzuxhu24T4kM2da8hNmvb2I3-mOdxIRsNip1-b99HrFiiLc-tvM8kvFfCGWtHdT4oA0war3bnLcyAHZS4nP-Ia2detblSrZeQpO1sHoE; .AspNetCore.Antiforgery.MNNZfym4qBE=CfDJ8FWxvE2ikE1EjQxiKfnQushq5RnwphqkveBPKyzS6IlVoqzFgTBSe0Fs9QltetUdMre09eYRRuaQ68OoCbueXQvUVBVAixdeVDDaOPZQdkoVoEosD6K4nH_SjpeNZZyA_mshOWl6oFAszgq5bBmtK34; .Aspire.Dashboard.Antiforgery=CfDJ8P_SUhKqPFJIsNvS2d1n0SbdhMm2jEnCYcCCRVG0fyc70pQgIe5UHxJvfuuuK43UosCyYt6y6iUhzlGGVi7IWV_qZaXnJ8TZawRuzv6uKMUQpcHFacYE25L-oRIzupoLdO94MhBQowx2zc6s6Yw1e58; .AspNetCore.Antiforgery.2vvpipIrzWI=CfDJ8P_SUhKqPFJIsNvS2d1n0SbH5BuhaBKB7w3C0xeYGhv7kY25y3pmB9D_MpNa1ukIu8F1v_LAapafc6jfqNTgWWaX94UQEMgILvAhu4pcDldoq6fLatUNp5QbQHAFJ5T7g_ziTGAgczTIGh0RYSUe-08; _gcl_au=1.1.756372211.1750344001.612451325.1751995609.1751995745; .AspNetCore.Antiforgery.JdqgSCFnl74=CfDJ8P_SUhKqPFJIsNvS2d1n0Sb_yhUVoaqPY8fG2gIkncrGxqUrQhMYbZdoG-EOBm7-HzmYLb44d98Os8AEpe-JIbPt2NHlU3DC8iDjf3Pa8e64RXSn-AvTc5cBPtbWDrUPkUdXuMzEv3HotkDpymmXeKs; .AspNetCore.Identity.Application=CfDJ8P_SUhKqPFJIsNvS2d1n0SbOLDK_xh_JC5usKHJVjyGsCF2yBgQQsQJOWPrCyz41SNng1JX-J_J2LlSEWa8E6pCVF09GViUx5p_5ElBt8bd8qI_OnlTWZLboAHinJbNKWcN4pWHy3405aivbCoQ9BVUEwvmMnfZqcXa4lQEqJ1_mwbeHJLTeBhOzKPp8Nwv_EG4YDMPF3HpdMoeYvZiBB4OX5weAAWx9GVgrClRzDFy-jYyYakfI8ua74wX3tMvbBRLBAhlRf3FC89Cx670k_-yfcmXhMY1mqDoKVYg03enQms3eibwEaACzT32iQAr6Irl60W4sqioviMP92xhjAAI6imx76p9oeS3ESX38yE6JJjEjC_pHyUIIEoY3vmROLTDc7Wu2mT5x2mOSQ69-ZsMTpT7IqHr6cOBLRXnRUw4_siWuO69ITy3Zl9w24dPnuueNi_rwrqs9NWCWDfQRckSRmJLulZP662JIG4D5LuGANl3w6FBmEaUljpiPZtlydiFFALm8R6lketn50YtgpDE78fQGnIHCkGLhkuI45FfeJDTgyc04481rAjU-j3pBN5U-Ftr1JQMUaZdFrYbgSjOULds-Cz27vsmQWb_7fgyMOE6z6RcsUVFK4wec_5pUZRFGfdbqvjDnRtz-ihOaAYRmCQObmcrcH3tYK8nv78NuswT8gMWMv7GNqYlpZg59inaaSBEIIFpI9Y8t_wwAaqs9OZWvzGiCCykR4kwfsqFB1IweoHDu3QkdnIP1kTB_yQ; .AspNetCore.Antiforgery.ysnkN8ddeK0=CfDJ8P_SUhKqPFJIsNvS2d1n0SY8EvY33QX_Uz_u7S1Pw3Tw_E4utqxsZvHG_MmfXAYxotKJpNHK0AFB74BLS7Iv3RYOPlsQdHE9OPU1KiqnC2PErA3jM7sVV4gDsFbda03H2jAFlLP3kkcvExkHXZP6mtE; .AspNetCore.Antiforgery.nzmdSgmTTsE=CfDJ8P_SUhKqPFJIsNvS2d1n0Sa4-vys5rnviGx-DDIaFMSqHARyQQbLmPhAxgGwwMyK_KF62U5AVj-41nlJMwjzLx4C5pblsSlZhms8j4Z-ImMV_1k_9qqfB6f7zfDpzEuFVXj_sgDPCJrG_9bS8td21YI; _ga_2NHKCE7933=GS2.1.s1752216613$o105$g1$t1752217201$j60$l0$h0; __next_hmr_refresh_hash__=300d3fa168b9e6a280a5260723cb6598633457081244afec; DigiInsureNcb=CfDJ8P_SUhKqPFJIsNvS2d1n0SYoPqDjrvxxAs8izbjwkzWN-9ZjVeCDWCUEYS3UxWW6T4dLmSf1uUAGfZIpKBUk0l57V22UUDXjiT3YvK3meX8RA_eFzk7fb23ikCLAe4ksYOHFW6BBczUSLTksL6zTl506Hi1TF0iSwhUsGaX_jfzlH7fiEOFcmA4jtLJEnGNSaZTRzkKcq1TALIC0ssut8xo4NKkE8xfrYiJFq4JnyH0Y8b582n-yOBt_z_6yL_HVxOLM750AILUheWVho5FOrE5sl0XJ2mmEdKgzgXUqK8Yq_aiKcC4fV17Vm0QM4yqUt-gPRwALql_sKd4LhhevXuQ
+  Host: localhost:7015
+  priority: u=1, i
+  Referer: https://localhost:7015/swagger/index.html
+  sec-ch-ua: "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+  sec-ch-ua-mobile: ?0
+  sec-ch-ua-platform: "Windows"
+  sec-fetch-dest: empty
+  sec-fetch-mode: cors
+  sec-fetch-site: same-origin
+  User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 200 OK
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+[
+  {
+    "id": 1,
+    "symbol": "MSFT",
+    "companyName": "Microsoft Corporation",
+    "purchase": 327.80,
+    "lastDividend": 0.68,
+    "industry": "Technology",
+    "marketCap": 2700000000000
+  },
+  {
+    "id": 2,
+    "symbol": "TSLA",
+    "companyName": "Tesla",
+    "purchase": 100.00,
+    "lastDividend": 1.10,
+    "industry": "Automotive",
+    "marketCap": 2345999999
+  },
+  {
+    "id": 3,
+    "symbol": "VTI",
+    "companyName": "Vanguard Total Investiments",
+    "purchase": 3300.00,
+    "lastDividend": 33.00,
+    "industry": "Index Fund",
+    "marketCap": 9999999999
+  },
+  {
+    "id": 4,
+    "symbol": "JGJ",
+    "companyName": "Johnson \u0026 Johnson",
+    "purchase": 163.45,
+    "lastDividend": 1.19,
+    "industry": "Healthcare",
+    "marketCap": 420000000000
+  },
+  {
+    "id": 5,
+    "symbol": "KAT",
+    "companyName": "Ketraco",
+    "purchase": 300.00,
+    "lastDividend": 220.00,
+    "industry": "Kenya",
+    "marketCap": 30000000
+  },
+  {
+    "id": 6,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 7,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 8,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 9,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 10,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  }
+]
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 05:41:30.495 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSB:00000001
+⏱️  Duration: 0ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: GET
+Path: /api/v2/stock/DeleteStockById/%7Bid%7D
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: 478062f3-75eb-44c1-b790-cd9970d75a94
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 405 Method Not Allowed
+
+📋 Response Headers:
+  Allow: DELETE
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 05:41:39.858 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSB:00000002
+⏱️  Duration: 185ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: DELETE
+Path: /api/v2/stock/DeleteStockById/%7Bid%7D
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: f380d4a7-aa02-4816-97a3-bc57058d22bc
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 400 Bad Request
+Content Type: application/problem+json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/problem+json; charset=utf-8
+
+📄 Response Body:
+{
+  "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+  "title": "One or more validation errors occurred.",
+  "status": 400,
+  "errors": {
+    "id": [
+      "The value \u0027{id}\u0027 is not valid."
+    ]
+  },
+  "traceId": "00-3beb1ce760330a68f29cac1457d24ccc-085df2ca646fe3df-00"
+}
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 05:42:21.275 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSB:00000003
+⏱️  Duration: 102ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: DELETE
+Path: /api/v2/stock/DeleteStockById/%7Bid%7D
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: e8c3a04f-05a5-4b98-a66e-69a54596b2c4
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 400 Bad Request
+Content Type: application/problem+json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/problem+json; charset=utf-8
+
+📄 Response Body:
+{
+  "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+  "title": "One or more validation errors occurred.",
+  "status": 400,
+  "errors": {
+    "id": [
+      "The value \u0027{id}\u0027 is not valid."
+    ]
+  },
+  "traceId": "00-11f12963b7d5dbbf4c692ae6fbf58821-6285277f9903354d-00"
+}
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 05:42:47.850 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSB:00000004
+⏱️  Duration: 350ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: DELETE
+Path: /api/v2/stock/DeleteStockById/10
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: b33fb694-c367-4438-95d3-cd32cc889796
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 200 OK
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+{
+  "message": "Stock Deleted",
+  "stockId": 10
+}
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 05:44:25.989 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSD:00000001
+⏱️  Duration: 69ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: GET
+Path: /api/v2/stock
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: 35849edc-2f77-47e2-b912-6e868388c724
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 200 OK
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+[
+  {
+    "id": 1,
+    "symbol": "MSFT",
+    "companyName": "Microsoft Corporation",
+    "purchase": 327.80,
+    "lastDividend": 0.68,
+    "industry": "Technology",
+    "marketCap": 2700000000000
+  },
+  {
+    "id": 2,
+    "symbol": "TSLA",
+    "companyName": "Tesla",
+    "purchase": 100.00,
+    "lastDividend": 1.10,
+    "industry": "Automotive",
+    "marketCap": 2345999999
+  },
+  {
+    "id": 3,
+    "symbol": "VTI",
+    "companyName": "Vanguard Total Investiments",
+    "purchase": 3300.00,
+    "lastDividend": 33.00,
+    "industry": "Index Fund",
+    "marketCap": 9999999999
+  },
+  {
+    "id": 4,
+    "symbol": "JGJ",
+    "companyName": "Johnson \u0026 Johnson",
+    "purchase": 163.45,
+    "lastDividend": 1.19,
+    "industry": "Healthcare",
+    "marketCap": 420000000000
+  },
+  {
+    "id": 5,
+    "symbol": "KAT",
+    "companyName": "Ketraco",
+    "purchase": 300.00,
+    "lastDividend": 220.00,
+    "industry": "Kenya",
+    "marketCap": 30000000
+  },
+  {
+    "id": 6,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 7,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 8,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 9,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  }
+]
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 05:51:50.358 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSF:00000001
+⏱️  Duration: 100ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: GET
+Path: /api/v2/stock
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: 640cee41-8942-45ca-8416-ea4454679323
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 200 OK
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+[
+  {
+    "id": 1,
+    "symbol": "MSFT",
+    "companyName": "Microsoft Corporation",
+    "purchase": 327.80,
+    "lastDividend": 0.68,
+    "industry": "Technology",
+    "marketCap": 2700000000000
+  },
+  {
+    "id": 2,
+    "symbol": "TSLA",
+    "companyName": "Tesla",
+    "purchase": 100.00,
+    "lastDividend": 1.10,
+    "industry": "Automotive",
+    "marketCap": 2345999999
+  },
+  {
+    "id": 3,
+    "symbol": "VTI",
+    "companyName": "Vanguard Total Investiments",
+    "purchase": 3300.00,
+    "lastDividend": 33.00,
+    "industry": "Index Fund",
+    "marketCap": 9999999999
+  },
+  {
+    "id": 4,
+    "symbol": "JGJ",
+    "companyName": "Johnson \u0026 Johnson",
+    "purchase": 163.45,
+    "lastDividend": 1.19,
+    "industry": "Healthcare",
+    "marketCap": 420000000000
+  },
+  {
+    "id": 5,
+    "symbol": "KAT",
+    "companyName": "Ketraco",
+    "purchase": 300.00,
+    "lastDividend": 220.00,
+    "industry": "Kenya",
+    "marketCap": 30000000
+  },
+  {
+    "id": 6,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 7,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 8,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 9,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  }
+]
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 06:02:56.357 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSG:00000009
+⏱️  Duration: 92ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: GET
+Path: /api/v2/stock
+Remote IP: ::1
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br, zstd
+  Accept-Language: en-US,en;q=0.9
+  Cookie: .AspNetCore.Antiforgery.pYDVcaH4NUY=CfDJ8MO3LzvhetJMtEpHkXlqB7zjMmoksRqUVY6PqlMlVTH-CDkrheKqGSshwXp8zTxjqv-JZjr0LctNrAbnerYL_S5dgKr4VGBv4BtdHVhjfovoPG-CFyg-n1kXL0pRjD44En8ahfhpzdLfSkPdPYvkYZM; _ga=GA1.1.1559382876.1741878375; .AspNetCore.Antiforgery.wR7UGBWg3pQ=CfDJ8MO3LzvhetJMtEpHkXlqB7zbZWiyybbQ8bGG21K_Qq6cVcY3iziBNK-9dhs6NSjM2GxwevZXpXX5FL0Cf1-mnVYmRENNA9xO_Xn1oEurfl6exgysZKN-nsmf2emGAV7fWs2NbOI3Uq8mZ1bSu07LI5Q; .AspNetCore.Antiforgery.SjkLaH4e5ME=CfDJ8MO3LzvhetJMtEpHkXlqB7xESsEudiLpIkltdm9n8SfjG5mDQMg0OQj1iRvwUvGjs4BAaqIPuVbq0vZ7z4RXsDpjewHRVDuBdyGUGF2ApCvpiCLbqJtNdnrBH1CbOogWS3U3_wcnwmdNPRpx9e-Nm9A; .AspNetCore.Antiforgery.BjjINtxfnXk=CfDJ8FWxvE2ikE1EjQxiKfnQusglW3_sEF0dtgsGMZJKdx70rlB-55SdxJMWtKmMWkb7maTn_cb4diLtthSi6HXn2JifF1vLzsFR0edEdcX9ZJSaT1ZFBxJT2wl3eqeWS7nHPejiE1CcxGruENCblk6BNZA; .AspNetCore.Antiforgery.8OQEEoxDuso=CfDJ8FWxvE2ikE1EjQxiKfnQushjFjU_ElJ5we_FtSjT71j_LPAoWlzZFMZutWYSP6K-DYkYWge507KS4645Sb2NhzdvXQWHheRH1lz0DNP4lvZrNPHVrtjxiKcSV8a4qaP_CqHJ-sTorznhAZIXBrwR9A4; .AspNetCore.Antiforgery.AhKeMDX7XwY=CfDJ8FWxvE2ikE1EjQxiKfnQusikvWG4dl0sWNJAiw3NSxx33rZgqOIip0LFFUaFFxbIMbTWUFyjg59wGBfbpiksjR6gFqHES0K6G778CetDbbW-ewdOh8FCN5jRsQPFZ0Jcu0MzvZAu8QjZGkAXS1JZdvA; .AspNetCore.Antiforgery.WaGYNSn0P28=CfDJ8FWxvE2ikE1EjQxiKfnQusg6F8THiX5sKyBNKn2OHKDCQy5u1AiXxynHM5tnX8-yZ26I5vPzo8xUgLIl9dIBulByZncrDEiFeTdcKktCwtYawHYXg1zKReKKSX9f3WKHXPVkfM8L7bkEsATfOH1vuWM; .AspNetCore.Antiforgery.uicttDrLhko=CfDJ8FWxvE2ikE1EjQxiKfnQusjJiUg93tFvVG5TeaLcIBxz-upOIeODeEJTQw_NWe3Q6_yxwYUbC_jQYh9AJuOeFNq_6Y0WCgU9CID_kTuqn-jRX9ejRrQjZXj2yeyd9Jfy1eYiKc8LXUfCpsAjp4FbRqw; .AspNetCore.Antiforgery.gMEeFxiGxYA=CfDJ8FWxvE2ikE1EjQxiKfnQusjhTeNzzf5jzABRzIWE83NNSQc_jnTkEbsxoz_N-vsN77oylG-nBQwn_QNbK-iVAZi9ywCASkO_V2qmeagX_qdioByU87hzvd0rWYETmTfq0zXSUXsHmlWxY47yyGlmZE8; AdminAuth=CfDJ8FWxvE2ikE1EjQxiKfnQusglrUpvYZFNcOyA7kwflBsomBXZJ6LXiz4DO7NL4XdbSw1sGaYPR0taQwEwvLd7aL5E_-AAqmAa1ez6aiUILECTLhO81X2HYYblQ5n2fk7Om5xHaUB6pGM-JlfvgIR96G9VMgzTDBPWUQ4pCUSR6H_3d8ogsidp76KzT-fYqQom9UrKYqv7T_UpunaSHp5T8eDdCY5TE5PYxRNOsFG45P0cviy4ACFppuo7kffftDfN9j6-KFMZWofTnvrZw8cCsTaBr8iFEYztbMEhyDXilHFCu_lqcB68CwJSwjZVxHcNoUFndOLK6gEVfAZuwESLXLh-UfnbUlPAV696b-j2SbKyNK4NFAUdxUKxKMi5CS8Xzg6vkb-1zSq_TEYJVhIRCx3wMIGdlI3_L6adrPIfIP2i9jJ6OO1b25cgPylhtwNS8Jj_Okvi6h8E94RP0TycQIOmWYM9-iciIhn8btjYXUhby_Oi18Mzb90FLpfXhbjIoWjukbj_V5qwUMbWUdysrcXmGOMmLSeDqm-Kp7EJ1M5GaFPwbXrzXnNgun9vseGUbnespgpcHD6scz_1DWg_1BBXVBHGiGruz3k-DYdMO1eaD0XKhfFxcRNqXgltONxnP5niAYOdoNBKIdL465a4Gh26gV4VgQ7WdfYPka9lQTjvq-dKOLMSTx8ZJR6n63vGrUwaU01OxPcebQy8LniZO6WCCSP0Piyq1QEGkaPNX0ir73xkPKRDfTPZDRX_bxTUnJG4R_UlcDpNFwgvNhn_Slw; .AspNetCore.Antiforgery.MAT0zgqzAd4=CfDJ8FWxvE2ikE1EjQxiKfnQusi2zi-ur2OFp4CFeqzK8gaJZ5CP7jyEO0BUtaMccMBm7o5heAAL9KxnWNb9rkvZhFGsv3IcBFKO4c_sUiPLiS9kVjotyyKRranjZOOkIUBzmV-LVvFtt672XXYr9l1E2ag; .AspNetCore.Antiforgery.D6ymX2i0xDQ=CfDJ8FWxvE2ikE1EjQxiKfnQushbwoXM155qcQ55Lt76JbH3OHaqAVnI0e3qsNBozrlr982HgPlTbDixyit0ZuVr6Lz6_f3BuZoTSILgzLWAzLUblfVcevZIh2fcm_NFvaUMFqb_0AIQx8Jk6nfNd6F-9yU; CSRF-TOKEN=CfDJ8FWxvE2ikE1EjQxiKfnQusg-JIG-VCsvh-X__iDkYiy1-oT0olfY00C0OWne1F4Irxh4O054ApMhntEi7IdY3tZy8B_Crs7PSyAK1au3XZnZqCK2mclFMCUVqhJHXV_8qetRvKZhIN8hCPTD5yZnDdY; .AspNetCore.Antiforgery.WYcEegvIlRY=CfDJ8FWxvE2ikE1EjQxiKfnQusijGINuuQIZVqYAB0_xMZ0CiRJuAU3TIJ3RRf8o5Epi0sbw6KM_LAb8GY7R57atZsv-QxPG9zsBTV2dzyhb6ILCPDWAqK5_mdZUD4pzskp_5_YxX8V7dOUcG78-sg9QHdw; .AspNetCore.Antiforgery.kJlxBuqQZrs=CfDJ8FWxvE2ikE1EjQxiKfnQusi4YTmiu9GodEQdcfen_zTWOV-vHzg0O4_5b5x_G13VN-alXX2DGdV89VPFUYoMcWPudPJoSAdw3-ai86M2PlvAb-eeO72axUQ5YRfNfxIc3orZWWBhghDcw5Nto95ofR4; .AspNetCore.Antiforgery.t5ViB1gXHPw=CfDJ8FWxvE2ikE1EjQxiKfnQusiUYGYVcBqEYxLuUVlaPKa7bX5wJoMHaaP25Gsp7c5ilGLP-FsUJSx50rmiR8u7vLfXmEJsknMRlvKP0PudePC0Q5J-cUoHcIysXTJ4i9vFAI0mxpy0oVAj_t9zuqAd38M; .AspNetCore.Antiforgery.=CfDJ8FWxvE2ikE1EjQxiKfnQusgU93PUGHGxyP_4zvV4qoq1oBAjwOjGAqsYJD5a_rbqVYu5Hj4xJjkKMm8Gs-k-NOWHmq1UBjOiobskxqSUIxnVwvvfZ86_NArWJbMr2hOFQNlBEuOmm7IZy4GVLjgBp6M; __Host-X-CSRF=CfDJ8FWxvE2ikE1EjQxiKfnQusg6ithS8lYCUiI0WGXfhFm-rN5DLBtd6NYVGLuDSZlijx7SrEQvIFY8ywdw4W975Gj2kT7iNbpK8nefmKw49xwHFo-4f1XoKY8IulinHkPoITkayUoiKrtdfkdwV2B-RPo; XSRF-TOKEN=CfDJ8FWxvE2ikE1EjQxiKfnQusiu57vnH1yWZ3TPGdNIWZMGHQJCNEEzcFF626nB48td9C3zSdzas_0bbrfezMyck-7Ada7EV6R5HpC5Vhno2i_uKdrPMTASgYD4K9upWvvvicT7D0E4xoFjD2Df2xggX_o; .AspNetCore.Antiforgery.T1Qki5hDfG4=CfDJ8FWxvE2ikE1EjQxiKfnQush0IgwsHkDAA5bKIRaclhcvBcTHS1I0XwgGHO_jiofid97o-xAnH5WkOwu-8sSe4kw_DRynbgpdE67CLm8o0fmLN0HbKNvD64hgfsnoC6FUkxnbjAg0s8IcH4cb8Z8cl0Y; .AspNetCore.Antiforgery.eL9x9N167S4=CfDJ8FWxvE2ikE1EjQxiKfnQusiuoBrAPXYqlCuCaFOggaVs_3weeugg804zPWL_teRMUzektdKDSdcQ-uX32vA6onZs0FKCQvWynOtZnENmJTes7ym1A8s-IBgYbkVAf11_iRnipQTtP_uRXyS0Sy9Y35E; .AspNetCore.Antiforgery.phQmEkrK8jQ=CfDJ8FWxvE2ikE1EjQxiKfnQushyOqX8H2kLeNdbU8MIUxo3Xk8_32ViMfekapcqZ6YkefYy9wXvrkq3wuU2bg42dJft6Q1YuwsRzZxzgNgsTb7-njE_kOWGfhAjkTjXhZJA_UgqG2EuERMgARuv5jZ2J0A; ASP.NET_SessionId=gke51aqbb5h5tnue5hmsmbdg; .AspNetCore.Antiforgery.5tzYQJxiQzw=CfDJ8FWxvE2ikE1EjQxiKfnQusiGHeGZr3Zg7S-EbBabowdhct4A8LFSDKcAHpQc6XXLN0BTLpeVlFtfUOpfjY5ZV7UPeCOnXt9dRWnWG9y0Sf0slJ6est1NdQtgHYzZGdrP0C06tPBKYhClW6KKO5Ab2Z0; .AspNetCore.Antiforgery._I4uxlErmN8=CfDJ8FWxvE2ikE1EjQxiKfnQushEHXmN-27e_voGzP8KgmfP7Ku8rf0lF_EO0oXDw8_XAhnGTzPijaRettxeGtLiQxV5-JdaMNGItpnXinpWzF84viiajMacwj01sKIklR6pNDRNKrzxc9R_kLi_CsL_bpI; .AspNetCore.Antiforgery.aAUx7_Wr4UM=CfDJ8FWxvE2ikE1EjQxiKfnQusgGAUxsv3VpDzgRbgs3sL29zOzfzuxhu24T4kM2da8hNmvb2I3-mOdxIRsNip1-b99HrFiiLc-tvM8kvFfCGWtHdT4oA0war3bnLcyAHZS4nP-Ia2detblSrZeQpO1sHoE; .AspNetCore.Antiforgery.MNNZfym4qBE=CfDJ8FWxvE2ikE1EjQxiKfnQushq5RnwphqkveBPKyzS6IlVoqzFgTBSe0Fs9QltetUdMre09eYRRuaQ68OoCbueXQvUVBVAixdeVDDaOPZQdkoVoEosD6K4nH_SjpeNZZyA_mshOWl6oFAszgq5bBmtK34; .Aspire.Dashboard.Antiforgery=CfDJ8P_SUhKqPFJIsNvS2d1n0SbdhMm2jEnCYcCCRVG0fyc70pQgIe5UHxJvfuuuK43UosCyYt6y6iUhzlGGVi7IWV_qZaXnJ8TZawRuzv6uKMUQpcHFacYE25L-oRIzupoLdO94MhBQowx2zc6s6Yw1e58; .AspNetCore.Antiforgery.2vvpipIrzWI=CfDJ8P_SUhKqPFJIsNvS2d1n0SbH5BuhaBKB7w3C0xeYGhv7kY25y3pmB9D_MpNa1ukIu8F1v_LAapafc6jfqNTgWWaX94UQEMgILvAhu4pcDldoq6fLatUNp5QbQHAFJ5T7g_ziTGAgczTIGh0RYSUe-08; _gcl_au=1.1.756372211.1750344001.612451325.1751995609.1751995745; .AspNetCore.Antiforgery.JdqgSCFnl74=CfDJ8P_SUhKqPFJIsNvS2d1n0Sb_yhUVoaqPY8fG2gIkncrGxqUrQhMYbZdoG-EOBm7-HzmYLb44d98Os8AEpe-JIbPt2NHlU3DC8iDjf3Pa8e64RXSn-AvTc5cBPtbWDrUPkUdXuMzEv3HotkDpymmXeKs; .AspNetCore.Identity.Application=CfDJ8P_SUhKqPFJIsNvS2d1n0SbOLDK_xh_JC5usKHJVjyGsCF2yBgQQsQJOWPrCyz41SNng1JX-J_J2LlSEWa8E6pCVF09GViUx5p_5ElBt8bd8qI_OnlTWZLboAHinJbNKWcN4pWHy3405aivbCoQ9BVUEwvmMnfZqcXa4lQEqJ1_mwbeHJLTeBhOzKPp8Nwv_EG4YDMPF3HpdMoeYvZiBB4OX5weAAWx9GVgrClRzDFy-jYyYakfI8ua74wX3tMvbBRLBAhlRf3FC89Cx670k_-yfcmXhMY1mqDoKVYg03enQms3eibwEaACzT32iQAr6Irl60W4sqioviMP92xhjAAI6imx76p9oeS3ESX38yE6JJjEjC_pHyUIIEoY3vmROLTDc7Wu2mT5x2mOSQ69-ZsMTpT7IqHr6cOBLRXnRUw4_siWuO69ITy3Zl9w24dPnuueNi_rwrqs9NWCWDfQRckSRmJLulZP662JIG4D5LuGANl3w6FBmEaUljpiPZtlydiFFALm8R6lketn50YtgpDE78fQGnIHCkGLhkuI45FfeJDTgyc04481rAjU-j3pBN5U-Ftr1JQMUaZdFrYbgSjOULds-Cz27vsmQWb_7fgyMOE6z6RcsUVFK4wec_5pUZRFGfdbqvjDnRtz-ihOaAYRmCQObmcrcH3tYK8nv78NuswT8gMWMv7GNqYlpZg59inaaSBEIIFpI9Y8t_wwAaqs9OZWvzGiCCykR4kwfsqFB1IweoHDu3QkdnIP1kTB_yQ; .AspNetCore.Antiforgery.ysnkN8ddeK0=CfDJ8P_SUhKqPFJIsNvS2d1n0SY8EvY33QX_Uz_u7S1Pw3Tw_E4utqxsZvHG_MmfXAYxotKJpNHK0AFB74BLS7Iv3RYOPlsQdHE9OPU1KiqnC2PErA3jM7sVV4gDsFbda03H2jAFlLP3kkcvExkHXZP6mtE; .AspNetCore.Antiforgery.nzmdSgmTTsE=CfDJ8P_SUhKqPFJIsNvS2d1n0Sa4-vys5rnviGx-DDIaFMSqHARyQQbLmPhAxgGwwMyK_KF62U5AVj-41nlJMwjzLx4C5pblsSlZhms8j4Z-ImMV_1k_9qqfB6f7zfDpzEuFVXj_sgDPCJrG_9bS8td21YI; _ga_2NHKCE7933=GS2.1.s1752216613$o105$g1$t1752217201$j60$l0$h0; __next_hmr_refresh_hash__=300d3fa168b9e6a280a5260723cb6598633457081244afec; DigiInsureNcb=CfDJ8P_SUhKqPFJIsNvS2d1n0SYoPqDjrvxxAs8izbjwkzWN-9ZjVeCDWCUEYS3UxWW6T4dLmSf1uUAGfZIpKBUk0l57V22UUDXjiT3YvK3meX8RA_eFzk7fb23ikCLAe4ksYOHFW6BBczUSLTksL6zTl506Hi1TF0iSwhUsGaX_jfzlH7fiEOFcmA4jtLJEnGNSaZTRzkKcq1TALIC0ssut8xo4NKkE8xfrYiJFq4JnyH0Y8b582n-yOBt_z_6yL_HVxOLM750AILUheWVho5FOrE5sl0XJ2mmEdKgzgXUqK8Yq_aiKcC4fV17Vm0QM4yqUt-gPRwALql_sKd4LhhevXuQ
+  Host: localhost:7015
+  priority: u=1, i
+  Referer: https://localhost:7015/swagger/index.html
+  sec-ch-ua: "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+  sec-ch-ua-mobile: ?0
+  sec-ch-ua-platform: "Windows"
+  sec-fetch-dest: empty
+  sec-fetch-mode: cors
+  sec-fetch-site: same-origin
+  User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 200 OK
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+[
+  {
+    "id": 1,
+    "symbol": "MSFT",
+    "companyName": "Microsoft Corporation",
+    "purchase": 327.80,
+    "lastDividend": 0.68,
+    "industry": "Technology",
+    "marketCap": 2700000000000
+  },
+  {
+    "id": 2,
+    "symbol": "TSLA",
+    "companyName": "Tesla",
+    "purchase": 100.00,
+    "lastDividend": 1.10,
+    "industry": "Automotive",
+    "marketCap": 2345999999
+  },
+  {
+    "id": 3,
+    "symbol": "VTI",
+    "companyName": "Vanguard Total Investiments",
+    "purchase": 3300.00,
+    "lastDividend": 33.00,
+    "industry": "Index Fund",
+    "marketCap": 9999999999
+  },
+  {
+    "id": 4,
+    "symbol": "JGJ",
+    "companyName": "Johnson \u0026 Johnson",
+    "purchase": 163.45,
+    "lastDividend": 1.19,
+    "industry": "Healthcare",
+    "marketCap": 420000000000
+  },
+  {
+    "id": 5,
+    "symbol": "KAT",
+    "companyName": "Ketraco",
+    "purchase": 300.00,
+    "lastDividend": 220.00,
+    "industry": "Kenya",
+    "marketCap": 30000000
+  },
+  {
+    "id": 6,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 7,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 8,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  },
+  {
+    "id": 9,
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "purchase": 180.50,
+    "lastDividend": 0.88,
+    "industry": "Technology",
+    "marketCap": 2800000000000
+  }
+]
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 06:03:37.673 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSI:00000001
+⏱️  Duration: 17ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: DELETE
+Path: /api/v2/stock/DeleteStockById/07
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: 3f97405a-359a-4335-8110-23bc748c2be2
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 200 OK
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+{
+  "message": "Stock Deleted",
+  "stockId": 7
+}
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 06:03:53.964 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSI:00000002
+⏱️  Duration: 40ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: DELETE
+Path: /api/v2/stock/DeleteStockById/077
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: f61bc881-9844-42dc-9f7e-43727c31039f
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 404 Not Found
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+{
+  "message": "that id wasn\u0027t found"
+}
+
+================================================================================
+
+================================================================================
+🌐 HTTP REQUEST/RESPONSE LOG WITH LOCAL TIME
+📅 Timestamp: 2025-08-20 06:04:56.019 ((UTC+03:00) Nairobi)
+🔍 Trace ID: 0HNEVI7VBSUSK:00000001
+⏱️  Duration: 10ms
+================================================================================
+
+📤 REQUEST
+----------------------------------------
+Method: DELETE
+Path: /api/v2/stock/DeleteStockById/077
+Remote IP: ::1
+User Agent: PostmanRuntime/7.45.0
+
+📋 Request Headers:
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Cache-Control: no-cache
+  Connection: keep-alive
+  Host: localhost:7015
+  Postman-Token: 7de06e52-18b6-48d7-9c52-13eff2727ece
+  User-Agent: PostmanRuntime/7.45.0
+
+📥 RESPONSE
+----------------------------------------
+Status Code: 404 Not Found
+Content Type: application/json; charset=utf-8
+
+📋 Response Headers:
+  Content-Type: application/json; charset=utf-8
+
+📄 Response Body:
+{
+  "message": "That id wasn\u0027t found",
+  "stockId": 77
+}
+
+================================================================================
+
